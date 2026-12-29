@@ -340,6 +340,7 @@ All searches using the New Revised Standard Version (NRSV) as the bible version 
 The bot will only detect bible verses written in these formats:
 - 1 John 1:9 NIV
 - Luke 9:1-10
+- John 3:35-4:2 NIV
 - Deuteronomy 1:3,5-7,10,4:2-4,6,8-10 KJV
 - Ezra 3:1, 3-7, 5:3, 6:3-7, 10
 - Ruth 1:10-11; 4:2-6, 10,21
