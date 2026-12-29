@@ -354,6 +354,8 @@ The bot will only detect bible verses written in these formats:
 - Nehemiah Chapter 10 ESV
 - Hosea Chapters 3-4,8
 
+You can also use ordinal numbers in book names, e.g. 1st John 1:9 or 2nd Timothy 3:16.
+
 You can use the bot's inline mode by tagging the bot, @bible_verses_bot, and then searching for the verse that you want to send to the chat.
 
 You can also use the /verse command to find the verse you're looking for.

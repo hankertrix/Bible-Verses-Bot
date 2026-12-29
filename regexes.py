@@ -19,3 +19,14 @@ bible_version_regex = re.compile(r" +(?:[A-Za-z\-]*|rcu17[ts]s)\Z")
 
 # Regex to find the number portion of the bible verse
 num_portion_regex = re.compile(r" *\d[\d,; \-]*(?:$|\Z)")
+
+# A book can be followed by a chapter number or the word "chapter" and a number
+chapter_start = r"(?: +chapters? +| *)\d{1,3}\b"
+ordinal_book_regex = re.compile(
+    r"\b(?<!\d[:-])(1st|2nd|3rd|4th) *([a-z]+)(?=" + chapter_start + ")"
+)
+# Skip the first numbered book and its chapter before looking for a separator
+book_separator_regex = re.compile(
+    r"\b(?<!\d[:-])[1-4] *[a-z]+" + chapter_start
+    + r"|([,; ])((?:\d+(st|nd|rd|th)? *)?[a-z]+)(?=" + chapter_start + ")"
+)

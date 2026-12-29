@@ -14,7 +14,9 @@ class MessageMatch:
     __slots__ = ("msg", "matches", "matches_index", "dic")
 
     def __init__(self, msg: str) -> None:
-        self.msg = msg
+        self.msg = regexes.ordinal_book_regex.sub(self.normalise_book_number, msg)
+        if self.msg != msg:
+            self.msg = regexes.book_separator_regex.sub(self.separate_books, self.msg)
         self.matches = []
         self.matches_index = []
         self.dic = {}
@@ -43,6 +45,22 @@ class MessageMatch:
 
         # Returns the match list
         return match_list
+
+    # Converts "1st John" and "1stJohn" to "1 John" before matching verses and chapters
+    def normalise_book_number(self, match: re.Match) -> str:
+        ordinal, book = match.groups()
+        for title in (f"{ordinal[0]} {book}", f"{ordinal[0]}{book}"):
+            if title in bible_chapt_dict or title in bible_dict:
+                # Tabs preserve offsets without adding the number to a preceding verse list
+                return title.rjust(len(match[0]), "\t")
+        return match[0]
+
+    # Keep a following book out of the previous verse list
+    def separate_books(self, match: re.Match) -> str:
+        separator, title, suffix = match.groups()
+        if separator and (suffix or title in bible_chapt_dict or title in bible_dict):
+            return "\n" + match[0][1:]
+        return match[0]
 
     # Finds the book number, like 1 John or 1 Timothy
     def find_book_num(self, book_index: int) -> str:
