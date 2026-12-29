@@ -184,11 +184,11 @@ wheels = [
 
 [[package]]
 name = "annotated-types"
-version = "0.8.0"
+version = "0.9.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/5f/56/a8120250d128bed162cd73c76d45f6ef9991f3e068f62a8ee060afa3104a/annotated_types-0.8.0.tar.gz", hash = "sha256:13b2beaad985e05e2d6407ee4c4f35590b11f8d693a258a561055cac8f64cab7", size = 15893, upload-time = "2026-07-23T20:16:13.995Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e6/03/54b10bdbc876e04212438dcc5701ed3f5baa5c4ad0ab0af981ffb2479754/annotated_types-0.9.0.tar.gz", hash = "sha256:11f17b0eb9a5cfd57c449c85cc6e642cd0f741ed77b0f9edd66b90d1b693aeb4", size = 30692, upload-time = "2026-12-28T01:24:27.302Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl", hash = "sha256:f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0", size = 13427, upload-time = "2026-07-23T20:16:12.938Z" },
+    { url = "https://files.pythonhosted.org/packages/55/0d/2169574afa94e34f477ceba1e739ae508ddc920b8a54c9e8fa6427054fda/annotated_types-0.9.0-py3-none-any.whl", hash = "sha256:aaec44242fa1ca64010f6ee8b9f5c19108ad9d0ffed1bdf51a6676c639261ed0", size = 13501, upload-time = "2026-12-28T01:24:25.694Z" },
 ]
 
 [[package]]
@@ -614,7 +614,7 @@ wheels = [
 
 [[package]]
 name = "fastapi"
-version = "0.168.5"
+version = "0.170.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
@@ -625,9 +625,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "typing-inspection" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/af/d7/01905eb5767d515e69ba920cb0d498ec5d7d496840b16a6a9619caa042a2/fastapi-0.168.5.tar.gz", hash = "sha256:7d3b4f4377ac398b9e5ccb4bce7aa51f59151b871c6589cb09d5f6ec13e49706", size = 574327, upload-time = "2026-12-25T15:27:15.002Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/94/91/a3fd65972b31254ee279dc4c1c42d58444ea38deee46c0a23fc7caf108ef/fastapi-0.170.3.tar.gz", hash = "sha256:cf1487c3dd14e500d41cf15b3ffe0f926f31a167954941ebd3f4406f2a5c22c0", size = 582865, upload-time = "2026-12-29T15:49:28.579Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/53/a8/a3e5c64bf73a47ed5dcaebffa8f870e141cb764cc77315a99f88cf3e2962/fastapi-0.168.5-py3-none-any.whl", hash = "sha256:2abdef5085a70245d5e87ba742ef791abf14417879a9cd4471192712b967df64", size = 167103, upload-time = "2026-12-25T15:27:13.228Z" },
+    { url = "https://files.pythonhosted.org/packages/31/7d/52223defcf5d50a218e447a5b37088757c78f2d1baf417762e4efa39e365/fastapi-0.170.3-py3-none-any.whl", hash = "sha256:1bc7bfcd9fdc0eea8817a9e97b1eb4dddbe0fa0fd1518e6635eb38e2412655f9", size = 170545, upload-time = "2026-12-29T15:49:27.02Z" },
 ]
 
 [[package]]
@@ -1664,15 +1664,15 @@ crypto = [
 
 [[package]]
 name = "pytelegrambotapi"
-version = "4.38.0"
+version = "4.38.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ba/2f/c9e1daad3b56f71c43c38b60de65edcc9424d8946f02291a2c451ad3f883/pytelegrambotapi-4.38.0.tar.gz", hash = "sha256:f32667d28113aab2fa16de67656242ce05a1dbf7a01eda0d55453bef9d2695e3", size = 1472202, upload-time = "2026-12-05T08:48:42.891Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0b/c9/1d2013ff758ee13b2f78183d46b86f2558055b6840a0869ca382fdb492ee/pytelegrambotapi-4.38.1.tar.gz", hash = "sha256:172e06c71ff993177122f735205fc1236a648cb02f5818649b0dcd24ad89a0f4", size = 1483734, upload-time = "2026-12-27T19:28:39.431Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e4/ee/fbbc280cc8bf7d363b2653c01f002c327b08ad61ee6b3d3650ece3633863/pytelegrambotapi-4.38.0-py3-none-any.whl", hash = "sha256:1841fb6a919ee71e60f6e60b96d65f3da492c7304bafad6afbeb90cf36e9c238", size = 362212, upload-time = "2026-12-05T08:48:41.327Z" },
+    { url = "https://files.pythonhosted.org/packages/24/22/bdcbae255d11a3c22aae3817c00eee630c8b1355fc30c95e071d7d6643b4/pytelegrambotapi-4.38.1-py3-none-any.whl", hash = "sha256:31d395d26358c8bc9c1de959780a5873d25c38470a7c68f2aa13fc1e43d4c9ba", size = 364222, upload-time = "2026-12-27T19:28:37.929Z" },
 ]
 
 [[package]]
